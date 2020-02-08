@@ -1,4 +1,4 @@
-<h1><b>APPUNTI DI TPS</b></h1>
+# <h1><b>APPUNTI DI TPS</b></h1>
 <h3>Servlet</h3>
 <p>Servlet è un programma scritto in Java e residente su un server, in grado di gestire le richieste generate da uno o più client, attraverso uno scambio di messaggi tra il server ed i client stessi che hanno effettuato la richiesta. Tipicamente sono collocate all’interno di Application Server o Web Application Server come, ad esempio, Tomcat.
 </p><br>
@@ -7,7 +7,9 @@ Ana <b>Servlet</b> non rappresenta unicamente (come invece si è spesso portati 
 </p>
 <p>
 Come lavora una HttpServlet avvalendoci dello schema seguente:<br>
+
 ![servlet_flusso](https://github.com/Boris-Turcan-Peano-5A/repoServletTPS/blob/master/servlet_flusso.png)
+
 </p>
 <p>
 <ol>

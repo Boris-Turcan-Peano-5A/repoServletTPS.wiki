@@ -59,4 +59,7 @@ Un oggetto di tipo <i>HttpServletRequest</i> consente ad una Servlet di ricavare
           È consigliato soprattutto in quelle richieste in cui è utile salvare nell’URL i parametri richiesti, ad esempio per poter essere cachati.<br>
       Esempio di utilizzo delle servlet con textbox e POST (servlet5.html form1.html(codice sorgente))<br>
           Il metodo POST si differenza da GET in quanto i parametri della richiesta non vengono passati in query string e quindi non possono essere tracciati nemmeno negli access log dei web server. Caso d'uso comune di una richiesta in POST è un form che invia dati personali, come in una registrazione.<br>
+<i>13/02/2020</i><br>
+  <b>Esempio servlet:</b><br>
+      Esempio di utilizzo delle servlet come "form validator"(login.html login1.java(codice sorgente))<br>
 </p>
